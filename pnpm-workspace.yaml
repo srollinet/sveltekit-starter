@@ -1,10 +1,15 @@
 minimumReleaseAge: 4320 # 3 days
 
+overrides:
+  '@opentelemetry/api': '^1.9.1'
+
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 14400 # 10 days
 
 blockExoticSubdeps: true
 
-onlyBuiltDependencies:
-  - esbuild
-  - protobufjs
+allowBuilds:
+  cpu-features: true
+  esbuild: true
+  protobufjs: true
+  ssh2: true

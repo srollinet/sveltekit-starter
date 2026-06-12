@@ -24,7 +24,7 @@
   },
   "keywords": [],
   "author": "SRoll",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@11.5.2",
   "lint-staged": {
     "*.{js,ts,svelte,css}": "eslint --fix",
     "*": "prettier --ignore-unknown --write"
@@ -64,11 +64,6 @@
     "typescript-eslint": "^8.58.2",
     "vite": "^8.0.9",
     "vitest": "^4.1.4"
-  },
-  "pnpm": {
-    "overrides": {
-      "@opentelemetry/api": "^1.9.1"
-    }
   },
   "dependencies": {
     "@nosecone/sveltekit": "^1.4.0",

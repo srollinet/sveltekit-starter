@@ -13,6 +13,8 @@ if ! docker info > /dev/null 2>&1; then
   sudo update-alternatives --set ip6tables /usr/sbin/ip6tables-nft || true
 fi
 
+pnpm self-update 11.5
+
 log "Installing dependencies..."
 pnpm install --frozen-lockfile 2>/dev/null || true
 log "Dependencies installed."
